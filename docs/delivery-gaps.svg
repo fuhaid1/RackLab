@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="507" height="157" preserveAspectRatio="xMinYMin meet" viewBox="0 0 507 157" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="507" height="157"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-157)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="507" height="157" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="25" y="23" width="30" height="81.67900000000373" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,43%,40%); fill-rule: evenodd;"/>
+			<text x="30.27" y="87.67900000000373" style="font-family: Helvetica; font-size: 10px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,175) scale(1,-1)">8.17</text>
+			<text x="37.22" y="9" style="font-family: Helvetica; font-size: 10px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,18) scale(1,-1)">1</text>
+			<rect x="78" y="23" width="30" height="100.36400000000356" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,25%,8%); fill-rule: evenodd;"/>
+			<text x="80.49" y="106.36400000000356" style="font-family: Helvetica; font-size: 10px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,212) scale(1,-1)">10.04</text>
+			<text x="90.22" y="9" style="font-family: Helvetica; font-size: 10px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,18) scale(1,-1)">2</text>
+			<rect x="131" y="23" width="30" height="79.76499999999987" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,43%,40%); fill-rule: evenodd;"/>
+			<text x="136.27" y="85.76499999999987" style="font-family: Helvetica; font-size: 10px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,171) scale(1,-1)">7.98</text>
+			<text x="143.22" y="9" style="font-family: Helvetica; font-size: 10px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,18) scale(1,-1)">3</text>
+			<rect x="184" y="23" width="30" height="79.91300000000706" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,43%,40%); fill-rule: evenodd;"/>
+			<text x="189.27" y="85.91300000000706" style="font-family: Helvetica; font-size: 10px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,171) scale(1,-1)">7.99</text>
+			<text x="196.22" y="9" style="font-family: Helvetica; font-size: 10px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,18) scale(1,-1)">4</text>
+			<rect x="237" y="23" width="30" height="79.7919999999931" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,43%,40%); fill-rule: evenodd;"/>
+			<text x="242.27" y="85.7919999999931" style="font-family: Helvetica; font-size: 10px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,171) scale(1,-1)">7.98</text>
+			<text x="249.22" y="9" style="font-family: Helvetica; font-size: 10px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,18) scale(1,-1)">5</text>
+			<rect x="290" y="23" width="30" height="79.90800000000718" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,43%,40%); fill-rule: evenodd;"/>
+			<text x="295.27" y="85.90800000000718" style="font-family: Helvetica; font-size: 10px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,171) scale(1,-1)">7.99</text>
+			<text x="302.22" y="9" style="font-family: Helvetica; font-size: 10px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,18) scale(1,-1)">6</text>
+			<rect x="343" y="23" width="30" height="79.76900000000342" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,43%,40%); fill-rule: evenodd;"/>
+			<text x="348.27" y="85.76900000000342" style="font-family: Helvetica; font-size: 10px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,171) scale(1,-1)">7.98</text>
+			<text x="355.22" y="9" style="font-family: Helvetica; font-size: 10px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,18) scale(1,-1)">7</text>
+			<rect x="396" y="23" width="30" height="100.29299999998784" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(64%,25%,8%); fill-rule: evenodd;"/>
+			<text x="398.49" y="106.29299999998784" style="font-family: Helvetica; font-size: 10px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,212) scale(1,-1)">10.03</text>
+			<text x="408.22" y="9" style="font-family: Helvetica; font-size: 10px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,18) scale(1,-1)">8</text>
+			<rect x="449" y="23" width="30" height="79.8620000000119" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,43%,40%); fill-rule: evenodd;"/>
+			<text x="454.27" y="85.8620000000119" style="font-family: Helvetica; font-size: 10px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,171) scale(1,-1)">7.99</text>
+			<text x="461.22" y="9" style="font-family: Helvetica; font-size: 10px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,18) scale(1,-1)">9</text>
+			<path d="M 10,108 L 494,108 Z" style="stroke: rgb(52%,23%,8%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 3;"/>
+			<text x="12" y="144" style="font-family: Helvetica; font-size: 10px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,288) scale(1,-1)">Seconds between updates</text>
+			<text x="353.78" y="144" style="font-family: Helvetica; font-size: 10px;fill: rgb(52%,23%,8%); stroke:none;" transform="translate(0,288) scale(1,-1)">Dashed line = 8.5 s control limit</text>
+		</g>
+	</g>
+</svg>

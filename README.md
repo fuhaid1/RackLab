@@ -2,6 +2,7 @@
 
 An ESP32-S3 monitors a data center rack, controls a fan locally and sends readings to a bilingual web dashboard over MQTT. The dashboard supports remote commands, CSV logs and nine bench experiments.
 
+- [Project report](docs/Project-Report.md) covers the design, experimental methods, measured results and limitations. [Download the PDF](docs/Project-Report.pdf).
 - [Team guide](docs/Team-Guide.pdf) covers the hardware, control algorithms, test results and 72-function register. The original project folder names in the guide correspond to `firmware/` and `dashboard/` here.
 - [Firmware](firmware/src/main.cpp) uses PlatformIO, Arduino and FreeRTOS.
 - [Dashboard](dashboard/index.html) runs as static HTML, CSS and JavaScript. The team hosted it on CasaOS with Mosquitto and Cloudflare Tunnel.
