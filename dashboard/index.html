@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RackLab</title><link rel="stylesheet" href="hardware.css"><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="testing.css"></head><body>
+<header><strong class="brand">RackLab</strong><nav><a id="navOverview" href="#overview" data-t="Overview"></a><a id="navAdvanced" href="#advanced" data-t="Advanced Data"></a><a id="navLogs" href="#logs" data-t="Data logs"></a><a id="navTesting" href="#testing" data-t="Testing"></a><button id="languageToggle">العربية</button><button id="themeToggle"></button></nav></header>
+<main><section class="intro"><h1 id="pageTitle"></h1><span id="status" role="status"></span></section>
+<p id="connection" role="status"></p>
+<section id="overviewPanel"><article class="health"><div><small data-t="General status"></small><h2 id="health"></h2><p id="conditions"></p></div><p id="alerts"></p></article>
+<div id="metrics" class="cards"></div><div class="pair equal"><article><h2 data-t="Rack temperature"></h2><canvas id="trend"></canvas></article><article><h2 data-t="Carbon dioxide"></h2><canvas id="co2Trend"></canvas></article></div>
+<div class="pair equal"><article><h2 data-t="Fine particles"></h2><canvas id="pmTrend"></canvas></article><article><h2 data-t="Cooling fan"></h2><div class="fanStat"><b id="fan"></b><span id="mode"></span></div>
+<div class="actions"><button id="autoControl" data-t="Automatic"></button>
+<label><span data-t="Manual fan duty"></span><input id="fanDuty" type="range" min="0" max="100" step="1" value="50"><output id="dutyValue">50%</output></label>
+<button id="applyFan" data-t="Apply fan speed"></button></div>
+<h2 data-t="PTC heater"></h2><p id="heaterState"></p>
+<button id="heaterControl"></button>
+<p data-t="Heater shuts off after 120 seconds, at 40 °C, on a water alarm, or when the rack temperature is unavailable."></p>
+<p id="controlStatus" role="status"></p></article></div></section>
+<section id="advancedPanel" hidden><article><h2 data-t="Sensor readings"></h2><div id="readings" class="readings"></div></article><article><h2 data-t="Latest device packet"></h2><pre id="raw" dir="ltr"></pre></article></section>
+<section id="logsPanel" hidden><article><div class="row"><h2 data-t="Data logs"></h2><button id="export" data-t="Download CSV"></button></div><p data-t="The latest 1,800 received samples are saved in this browser. Recording runs while this page is open."></p><p id="logCount"></p><p id="storageStatus" role="status"></p><div style="overflow:auto"><table><thead><tr><th data-t="Time"></th><th data-t="Rack temperature"></th><th data-t="Power"></th><th data-t="Alerts"></th></tr></thead><tbody id="logRows"></tbody></table></div></article></section>
+<section id="testingPanel" hidden></section><p id="updated"></p></main><footer data-t="RackLab · Rack monitoring"></footer><script type="module" src="hardware.js"></script></body></html>

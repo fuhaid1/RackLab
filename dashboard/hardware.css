@@ -1,0 +1,32 @@
+:root{color-scheme:light;--ink:#172c39;--muted:#536b79;--teal:#007567;--line:#d9e4e7;font-family:"DM Sans",system-ui,sans-serif;color:var(--ink);background:#f3f6f6}*{box-sizing:border-box}body{margin:0}header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem max(5vw,1rem);background:#122833;color:white}.brand{font-size:1.4rem}.brand i{font-style:normal;background:#125347;color:#8fe5cd;padding:.05em .25em;border-radius:4px}nav,.actions,.row{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}nav a{color:#cee0e3;text-decoration:none;font-size:.9rem}nav a[aria-current]{color:white;font-weight:700}main,footer{max-width:1160px;margin:auto;padding:1.5rem}.intro,.connect{display:flex;align-items:center;justify-content:space-between;gap:1rem}.kicker{font-size:.72rem;font-weight:700;letter-spacing:.15em;color:var(--teal)}h1{font-size:clamp(2rem,4vw,3.3rem);margin:.2rem 0;letter-spacing:-.045em}h2{font-size:1.1rem;margin:0}p,small{color:var(--muted);line-height:1.5}#status{padding:.4rem .8rem;border-radius:2rem;background:#dfe8ea;font-size:.85rem;white-space:nowrap}#status.live{background:#d8f2e7;color:#076449}.connect,article,details,.metric{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.2rem;margin-bottom:1rem}.connect{background:#e6f1ec}.connect div{flex:1}.connect p,article p{margin:.4rem 0}button{background:var(--teal);color:white;border:1px solid transparent;border-radius:6px;padding:.6rem .9rem;font-weight:650;cursor:pointer}.secondary{background:white;color:var(--ink);border-color:var(--line)}button:disabled{opacity:.45;cursor:default}input{border:1px solid #b4c4cb;border-radius:5px;padding:.5rem;color:var(--ink);width:100%}button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #da9731;outline-offset:2px}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}.metric span,.reading span{display:block;color:var(--muted);font-size:.85rem}.metric b,.fanStat b{display:block;font-size:2rem;letter-spacing:-.04em;margin:.6rem 0}.metric small{font-size:.75rem}.pair{display:grid;grid-template-columns:3fr 2fr;gap:1rem}.row{justify-content:space-between}.readings{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1rem}.reading{border-top:1px solid var(--line);padding:.7rem 0}.reading b{display:block;margin-top:.3rem}.actions{margin:1rem 0;gap:.6rem}.actions label{font-size:.75rem}.actions input{width:4.5rem}.fanStat{display:flex;align-items:center;gap:1rem}.fanStat span{color:var(--muted)}canvas{width:100%;height:145px;display:block}summary{cursor:pointer;font-weight:650}form{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem}form label{font-size:.8rem}footer{color:var(--muted);font-size:.8rem}a{color:var(--teal)}.entry{border-top:1px solid var(--line);padding:.45rem 0;font-size:.85rem}body.stale .metric b,body.stale .reading b{color:#738492}@media(max-width:740px){header,.intro,.connect{flex-wrap:wrap}.cards,.readings{grid-template-columns:repeat(2,1fr)}.pair{grid-template-columns:1fr;gap:0}main{padding:1rem}.connect div{flex-basis:100%}nav{gap:.6rem}form{grid-template-columns:1fr}}
+
+/* Fluid columns leave room for telemetry on both phones and wide monitors. */
+main, footer {
+  max-width: none;
+  width: 100%;
+  padding-inline: clamp(1rem, 3vw, 5rem);
+}
+header { padding-inline: clamp(1rem, 3vw, 5rem); }
+.cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); }
+.readings { grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); }
+.pair > *, .cards > *, .readings > *, form > * { min-width: 0; }
+@media (max-width: 740px) {
+  .cards, .readings { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+  .metric { padding: .85rem; overflow-wrap: anywhere; }
+  .metric b { font-size: clamp(1.3rem, 5.8vw, 2rem); }
+  .fanStat { flex-wrap: wrap; }
+  header nav { gap: .75rem; }
+}
+@media (max-width: 370px) {
+  .connect { gap: .5rem; }
+  .readings { grid-template-columns: 1fr; }
+}
+
+[dir="rtl"] .health { border-left: 1px solid var(--line); border-right: 5px solid var(--teal); }
+[dir="rtl"] .metric b { letter-spacing: 0; }
+table { width:100%; border-collapse:collapse; text-align:start; }
+th, td { text-align:start; padding:.7rem; border-bottom:1px solid var(--line); }
+#raw { text-align:left; }
+.actions input[type="range"] { width:clamp(9rem,18vw,16rem); max-width:100%; display:block; }
+.actions label { flex:1; min-width:9rem; }
+#controlStatus { min-height:1.5em; }

@@ -1,0 +1,12 @@
+firmware/.pio/
+firmware/build/
+firmware/include/secrets.h
+dashboard/config.js
+.vscode/
+.env*
+*.passwd
+*.key
+*.zip
+node_modules/
+.DS_Store
+Thumbs.db

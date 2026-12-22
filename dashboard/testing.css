@@ -1,0 +1,18 @@
+.labGrid{display:grid;grid-template-columns:minmax(290px,30%) minmax(0,1fr);gap:1rem;align-items:start}
+.labGrid article{min-width:0}
+#testingPanel fieldset{border:0;padding:0;margin:0;min-width:0}
+#testingPanel label{display:block;font-weight:600;font-size:.9rem;margin-bottom:.85rem}
+#testingPanel :is(select,input){display:block;width:100%;font:inherit;color:var(--ink);background:var(--panel,#fff);border:1px solid var(--line);padding:.7rem;border-radius:7px;margin-top:.4rem}
+#testingPanel p{margin:.8rem 0;overflow-wrap:anywhere}
+#testingPanel .labNote{border-inline-start:3px solid #cc8728;padding-inline-start:.8rem}
+#testingPanel progress{accent-color:var(--teal);width:100%}
+#testingPanel #abort{background:#a93730;color:white;border-color:#a93730}
+#summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:.6rem}
+#summary b{font-size:1.32rem;color:var(--teal);text-align:match-parent;overflow-wrap:anywhere}
+#graphs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:1rem}
+#graphs>div{min-width:0;border-top:1px solid var(--line);padding-block:.6rem}
+#graphs h3{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+#graphs canvas{height:260px;margin-bottom:.7rem}
+#runs{display:flex;gap:.6rem;flex-wrap:wrap}
+#testingPanel button{overflow-wrap:anywhere}
+@media(max-width:850px){.labGrid{grid-template-columns:minmax(0,1fr);gap:0}}
